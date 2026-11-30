@@ -1,16 +1,16 @@
-## Hi there 👋
+# Olá, eu sou o Gabriel 👋
 
-<!--
-**bnato/bnato** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Engenharia de Software na UNIBRASIL e estagiário em TI Industrial.
+Moro em Curitiba e estou construindo meu caminho para Cloud e DevOps.
 
-Here are some ideas to get you started:
+## Projetos em destaque
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **status-page**: painel de status em Python com GitHub Actions e GitHub Pages
+- **oauth-pages-lab**: login OAuth (Google e GitHub) em site estático no Cloudflare Pages, com D1 e Pages Functions
+- **previsao-do-tempo**: app web de previsão do tempo por cidade, em JavaScript
+- **calculadora-estatistica**: calculadora estatística web em JavaScript
+- **inteligencia-artificial-site**: site em HTML e CSS sobre inteligência artificial
+
+## Estudando agora
+
+Python, JavaScript, automação com GitHub Actions e serviços de nuvem.
